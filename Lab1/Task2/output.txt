@@ -1,0 +1,14 @@
+var ID
++ ADD
+6 NUM
+a ID
++ ADD
+b ID
+if IF
+( LP
+a ID
+== EQ
+5 NUM
+) RP
+{ LB
+} RB
